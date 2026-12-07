@@ -52,17 +52,22 @@ Import your WvW logs. The app **attaches the stats to the right player automatic
 - Add a **note** to each imported log (opponent guild, borderland, scrim). The **report link is saved** and opens with **Open report**.
 - **One log is active at a time**. Switch between logs or pick **All raids** for the combined summary.
 - Leaders can **add all players from a log to the member list**, with GW2 account, character name and specs.
+- **Save as squad** turns the squad played in a log into a test squad: classes, parties and who played.
 - **Per player stats:**
   - average deaths per raid
   - average combat time
   - kills and average kills per raid
-  - top and average DPS
+  - total damage and DPS
   - top healing, healing and barrier per second
   - cleanses and boon strips per minute
   - resurrects
+  - attacks blocked, evaded and invulned
 - **All 12 boons** for every player:
   - boon output to the **squad**, their **group** and **themselves**
+  - total generated amount and per-second value, with boon icons
   - their **uptime** (average stacks for Might)
+- **Conditions** with icons: how often each condition was applied and its total duration.
+- **Control:** hard CC and control effects (stun, daze, fear, taunt, immobile, chill, cripple, slow).
 - **Raid history:** every imported raid is listed on the player's page.
 - **Leaderboard** for each stat, for the **active log** or as an **all raids** summary, with an option to show only roster members.
 - **Compare two players** side by side. The better value is highlighted.
@@ -77,8 +82,12 @@ Import your WvW logs. The app **attaches the stats to the right player automatic
 - Leader mode can be protected with a **PIN**.
 - Leaders share the roster, squads and raids with the guild through **Settings → Export guild data**. Members import that export.
 
+### Several guilds
+- Create **several guilds** and switch between them in Settings. Each guild keeps its own members, squads, raids, logs, webhooks, role and theme. Nothing is lost when you switch.
+- Leaders can move a log to another guild.
+
 ### Other
-- Dark and light theme, or follow the phone's setting. A **Buka** theme with the Bookah [Buka] logo and crown.
+- Dark and light theme, or follow the phone's setting. Guild themes **Buka**, **QWOP** and **Ka**, each with its own logo and artwork.
 
 ## Privacy
 All data stays **on your own device**. Nothing is uploaded to a server. Discord webhook links are entered by each leader in Settings and are never part of the app. A guild-only Discord login is planned before any online sharing is added.
@@ -91,7 +100,8 @@ Developed by **Tenga**. Shout out to **Buka, Ka, QWOP and RIP BiG**.
 
 - [arcdps](https://www.deltaconnected.com/arcdps/) by **deltaconnected**, which records the combat logs.
 - [dps.report](https://dps.report) and its **developers**, for hosting and parsing logs.
-- **ArenaNet**, for Guild Wars 2, the GW2 API and the class icons.
+- **ArenaNet**, for Guild Wars 2, the GW2 API and the class, boon and condition icons.
+- QWOP logo and theme artwork by **Chase**, used with permission. It may not be used outside this app.
 
 Class and specialization icons are from the Guild Wars 2 Wiki. Guild Wars 2 © ArenaNet LLC. This is a free, fan-made, non-commercial tool, not affiliated with ArenaNet, NCSOFT, arcdps or dps.report.
 
