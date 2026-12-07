@@ -49,6 +49,9 @@ Import your WvW logs. The app **attaches the stats to the right player automatic
   - **TopStats** reports (TiddlyWiki `.html` and the "WvW Insights" pages)
   - **ARCBridge / AxiBridge** report links
   - Raw `.zevtc` files must be uploaded to dps.report first.
+- Add a **note** to each imported log (opponent guild, borderland, scrim). The **report link is saved** and opens with **Open report**.
+- **One log is active at a time**. Switch between logs or pick **All raids** for the combined summary.
+- Leaders can **add all players from a log to the member list**, with GW2 account, character name and specs.
 - **Per player stats:**
   - average deaths per raid
   - average combat time
@@ -61,7 +64,7 @@ Import your WvW logs. The app **attaches the stats to the right player automatic
   - boon output to the **squad**, their **group** and **themselves**
   - their **uptime** (average stacks for Might)
 - **Raid history:** every imported raid is listed on the player's page.
-- **Leaderboard** for each stat, either for **one raid day** or as an **all raids** summary, with an option to show only roster members.
+- **Leaderboard** for each stat, for the **active log** or as an **all raids** summary, with an option to show only roster members.
 - **Compare two players** side by side. The better value is highlighted.
 - **Choose stats** lets you show only the numbers you care about.
 
@@ -75,7 +78,7 @@ Import your WvW logs. The app **attaches the stats to the right player automatic
 - Leaders share the roster, squads and raids with the guild through **Settings → Export guild data**. Members import that export.
 
 ### Other
-- Dark and light theme, or follow the phone's setting.
+- Dark and light theme, or follow the phone's setting. A **Buka** theme with the Bookah [Buka] logo and crown.
 
 ## Privacy
 All data stays **on your own device**. Nothing is uploaded to a server. Discord webhook links are entered by each leader in Settings and are never part of the app. A guild-only Discord login is planned before any online sharing is added.
